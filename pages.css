@@ -138,17 +138,14 @@ p { text-wrap: pretty; }
   linear-gradient(to bottom, transparent calc(33.33% - 0.5px), rgba(255,255,255,.8) calc(33.33% - 0.5px), rgba(255,255,255,.8) calc(33.33% + 0.5px), transparent calc(33.33% + 0.5px), transparent calc(66.66% - 0.5px), rgba(255,255,255,.8) calc(66.66% - 0.5px), rgba(255,255,255,.8) calc(66.66% + 0.5px), transparent calc(66.66% + 0.5px)); }
 .phone__shutter { position: absolute; left: 96px; top: 444px; width: 40px; height: 40px; border-radius: 50%; background: #ffffff; box-shadow: inset 0 0 0 4px #ffffff, inset 0 0 0 8px #000000; }
 .phone__back { position: absolute; left: 12px; top: 37px; width: 22px; height: 22px; }
-.phone__print { position: absolute; left: 12px; top: 106px; width: 208px; height: 252px; background: linear-gradient(#e8e8e6, #d9d9d7); }
+.phone__print { position: absolute; left: 12px; top: 106px; width: 208px; height: 252px; background: #e0e0de url(images/support-print-frame.webp) 0 0 / 100% 100% no-repeat; }
 .phone__print img { position: absolute; left: 11px; top: 14px; width: 186px; height: 186px; object-fit: cover; }
-.phone__place { position: absolute; left: 0; right: 0; top: 214px; display: flex; align-items: center; justify-content: center; gap: 4px; font-size: 13px; color: #2b2b2b; }
-.pin { width: 13px; height: 13px; }
+.phone__place { position: absolute; left: 8.5px; right: 0; top: 214px; display: flex; align-items: center; justify-content: flex-start; gap: 1.5px; font-size: 13px; color: #2b2b2b; }
+.pin { width: 12px; height: 12px; }
 .phone__buttons { position: absolute; left: 12px; right: 12px; top: 457px; display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
-.phone_received .phone__buttons { top: 424px; }
 .phone__btn { display: flex; align-items: center; justify-content: center; height: 29px; border-radius: 15px; border: 1px solid #9a9a9a; font-size: 10px; font-weight: 700; text-transform: uppercase; }
 .phone__btn_dark { background: #000000; border-color: #000000; color: #ffffff; }
-.phone__link { position: absolute; left: 0; right: 0; text-align: center; font-size: 8px; text-transform: uppercase; }
-.phone__link_report { top: 467px; }
-.phone__link_block { top: 484px; }
+.phone__controls { position: absolute; left: 12px; top: 424px; width: 208px; height: auto; }
 .phone__exchange { position: absolute; left: 44px; top: 196px; width: 144px; height: 144px; }
 .phone__status { position: absolute; left: 0; right: 0; top: 374px; text-align: center; font-size: 10px; }
 
